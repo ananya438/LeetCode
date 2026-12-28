@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/ananya438/LeetCode/tree/master/0009-palindrome-number) |
 | [0357-count-numbers-with-unique-digits](https://github.com/ananya438/LeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0509-fibonacci-number](https://github.com/ananya438/LeetCode/tree/master/0509-fibonacci-number) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/ananya438/LeetCode/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Divide and Conquer
 |  |
 | ------- |
